@@ -1,0 +1,121 @@
+/* src/components/Header.css */
+.main-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  background-color: var(--color-bg-light); 
+  border-bottom: 1px solid var(--color-border);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.03);
+  position: sticky;
+  top: 0;
+  z-index: 50; 
+}
+.header-logo {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--color-text-primary);
+  margin: 0;
+  cursor: pointer;
+}
+.header-logo:hover {
+  color: var(--color-primary);
+}
+.header-nav {
+  display: flex;
+  gap: 1.5rem;
+}
+.header-nav button {
+  background: none;
+  border: none;
+  color: var(--color-text-secondary);
+  font-size: 0.95rem;
+  font-weight: 500;
+  cursor: pointer;
+  padding: 0.5rem 0;
+  transition: color 0.2s, border-color 0.2s;
+  border-bottom: 2px solid transparent;
+}
+.header-nav button:hover {
+  color: var(--color-text-primary);
+  border-bottom-color: var(--color-primary);
+}
+.auth-controls {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+.welcome-message {
+  font-size: 0.9rem;
+  color: var(--color-text-secondary);
+  margin-right: 0.5rem;
+}
+.login-button, .register-button, .profile-button, .logout-button {
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  border: none;
+  font-size: 0.9rem;
+  transition: all 0.2s;
+}
+.login-button, .profile-button {
+  background-color: var(--color-primary);
+  color: #ffffff;
+}
+.register-button {
+  background: none;
+  border: 1px solid var(--color-primary);
+  color: var(--color-primary);
+}
+.logout-button {
+  background-color: var(--color-danger);
+  color: #ffffff;
+}
+.login-button:hover, .profile-button:hover, .logout-button:hover {
+  opacity: 0.85;
+}
+.register-button:hover {
+  background-color: rgba(16, 185, 129, 0.1);
+}/* src/components/Header.css (Adicionar no final) */
+
+/* --- Estilos da Barra de Busca --- */
+.search-form {
+  display: flex;
+  flex-grow: 1; /* Faz a barra ocupar o espaço do meio */
+  max-width: 400px; /* Limita a largura */
+}
+
+.search-input {
+  width: 100%;
+  padding: 0.6rem 1rem;
+  font-size: 0.9rem;
+  border: 1px solid var(--color-border);
+  border-right: none;
+  background-color: var(--color-bg); /* Fundo cinza claro */
+  color: var(--color-text-primary);
+  /* Arredonda o canto esquerdo */
+  border-top-left-radius: 8px;
+  border-bottom-left-radius: 8px;
+}
+.search-input:focus {
+  outline: none;
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.3);
+}
+
+.search-button {
+  padding: 0.6rem 1rem;
+  border: none;
+  background-color: var(--color-primary); /* Verde */
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+  /* Arredonda o canto direito */
+  border-top-right-radius: 8px;
+  border-bottom-right-radius: 8px;
+  transition: background-color 0.2s;
+}
+.search-button:hover {
+  background-color: var(--color-primary-dark);
+}

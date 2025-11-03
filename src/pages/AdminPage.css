@@ -1,0 +1,229 @@
+/* src/pages/AdminPage.css (O CSS completo para as duas abas) */
+.admin-tabs {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 2rem;
+  border-bottom: 2px solid var(--color-border);
+}
+.admin-tabs button {
+  padding: 0.75rem 1.5rem;
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--color-text-secondary);
+  background-color: transparent;
+  border: none;
+  cursor: pointer;
+  border-bottom: 2px solid transparent;
+  transform: translateY(2px);
+}
+.admin-tabs button:hover {
+  color: var(--color-text-primary);
+}
+.admin-tabs button.active {
+  color: var(--color-primary);
+  border-bottom-color: var(--color-primary);
+}
+.admin-form-container {
+  background-color: var(--color-bg-light);
+  padding: 2rem;
+  border-radius: 12px;
+  border: 1px solid var(--color-border);
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+}
+.admin-form-container h2 {
+  margin-bottom: 2rem;
+  font-size: 1.75rem;
+  border-bottom: 1px solid var(--color-border);
+  padding-bottom: 1rem;
+}
+.admin-form .form-group {
+  margin-bottom: 1.25rem;
+}
+.admin-form .form-group label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--color-text-secondary);
+}
+.admin-form input[type="text"],
+.admin-form textarea {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  border: 1px solid var(--color-border);
+  background-color: var(--color-bg);
+  color: var(--color-text-primary);
+  border-radius: 8px;
+  font-size: 1rem;
+  box-sizing: border-box;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+.admin-form input[type="text"]:focus,
+.admin-form textarea:focus {
+  outline: none;
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.3);
+}
+.admin-form textarea {
+  min-height: 150px;
+  resize: vertical;
+}
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1.25rem;
+}
+.form-row-flags {
+  display: flex;
+  gap: 2rem;
+  align-items: center;
+  margin-top: 1rem;
+  margin-bottom: 1.5rem;
+}
+.form-row-flags label {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--color-text-primary);
+  font-weight: 500;
+  cursor: pointer;
+}
+.submit-buttons-row {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+.submit-button {
+  padding: 0.8rem 1.5rem;
+  border: none;
+  border-radius: 8px;
+  background-color: var(--color-primary);
+  color: #ffffff;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+.submit-button:hover:not(:disabled) {
+  background-color: var(--color-primary-dark);
+}
+.submit-button:disabled {
+  background-color: #ccc;
+  cursor: not-allowed;
+}
+.cancel-button {
+  padding: 0.8rem 1.5rem;
+  border: 1px solid var(--color-text-secondary);
+  border-radius: 8px;
+  background-color: transparent;
+  color: var(--color-text-secondary);
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+.cancel-button:hover:not(:disabled) {
+  background-color: var(--color-bg);
+  border-color: var(--color-text-primary);
+  color: var(--color-text-primary);
+}
+.admin-list-container {
+  margin-top: 3rem;
+  background-color: var(--color-bg-light);
+  padding: 2rem;
+  border-radius: 12px;
+  border: 1px solid var(--color-border);
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+  overflow-x: auto; 
+}
+.admin-list-container h2 {
+  margin-bottom: 1.5rem;
+  font-size: 1.75rem;
+  border-bottom: 1px solid var(--color-border);
+  padding-bottom: 1rem;
+}
+.post-list-table,
+.user-list-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  min-width: 600px;
+}
+.post-list-table th,
+.user-list-table th {
+  padding: 0.75rem 1rem;
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  color: var(--color-text-secondary);
+  background-color: var(--color-bg);
+  border-bottom: 2px solid var(--color-border);
+}
+.post-list-table td,
+.user-list-table td {
+  padding: 1rem;
+  border-bottom: 1px solid var(--color-border);
+  vertical-align: middle;
+  font-size: 0.95rem;
+  color: var(--color-text-primary);
+}
+.post-list-table tr:last-child td,
+.user-list-table tr:last-child td {
+  border-bottom: none;
+}
+.post-list-table td:first-child,
+.user-list-table td:first-child {
+  font-weight: 600;
+}
+.user-list-table td:nth-child(2) {
+  color: var(--color-text-secondary);
+  font-size: 0.9rem;
+}
+.action-buttons {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+}
+.action-buttons .edit-button,
+.action-buttons .delete-button {
+  padding: 0.5rem 0.8rem;
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+  font-size: 0.85rem;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+.action-buttons .edit-button {
+  background-color: #f3f4f6;
+  color: #374151;
+}
+.action-buttons .edit-button:hover {
+  background-color: #e5e7eb;
+}
+.action-buttons .delete-button {
+  background-color: var(--color-danger);
+  color: #fff;
+}
+.action-buttons .delete-button:hover {
+  opacity: 0.85;
+}
+.user-list-table .role-button {
+  padding: 0.25rem 0.75rem;
+  border-radius: 99px;
+  font-weight: 700;
+  font-size: 0.8rem;
+  border: none;
+  cursor: pointer;
+  text-transform: uppercase;
+  min-width: 60px;
+  text-align: center;
+}
+.role-button.admin {
+  background-color: #fef3c7;
+  color: #92400e;
+}
+.role-button.user {
+  background-color: #f3f4f6;
+  color: #4b5563;
+}

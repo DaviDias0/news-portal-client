@@ -1,0 +1,16 @@
+/* src/components/MainLayout.css */
+.layout-container {
+  display: flex;
+  min-height: 100vh;
+}
+.layout-content {
+  margin-left: 260px; /* Largura da Sidebar */
+  width: 100%;
+  padding: 2rem; 
+  background-color: var(--color-bg); 
+  color: var(--color-text-primary);
+}
+.layout-content > div {
+  max-width: 1200px;
+  margin: 0 auto;
+}
