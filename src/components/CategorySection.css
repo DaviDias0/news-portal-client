@@ -1,0 +1,29 @@
+.category-section {
+  width: 100%;
+  margin-bottom: 2.5rem;
+}
+
+.category-section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 3px solid var(--color-primary); /* Linha verde abaixo do título */
+  padding-bottom: 0.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.category-section-header h2 {
+  font-size: 1.75rem;
+  color: var(--color-text-primary);
+}
+
+.see-all-link {
+  color: var(--color-primary-dark);
+  font-weight: 600;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.see-all-link:hover {
+  color: var(--color-primary);
+}
