@@ -1,3 +1,4 @@
+/* src/components/CategorySection.css */
 .category-section {
   width: 100%;
   margin-bottom: 2.5rem;
@@ -15,6 +16,7 @@
 .category-section-header h2 {
   font-size: 1.75rem;
   color: var(--color-text-primary);
+  margin: 0; /* Adicionado para resetar a margem do h2 */
 }
 
 .see-all-link {
@@ -22,8 +24,19 @@
   font-weight: 600;
   text-decoration: none;
   transition: color 0.2s;
+  font-size: 0.95rem; /* Adicionado para consistência */
 }
 
 .see-all-link:hover {
   color: var(--color-primary);
+}
+
+/* Esta regra é essencial para o layout G1 e 
+   provavelmente é compartilhada com o HomePage.css 
+*/
+.news-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1.5rem;
+  margin-top: 1rem;
 }

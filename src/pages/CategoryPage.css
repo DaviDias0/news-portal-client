@@ -1,0 +1,71 @@
+/* src/pages/CategoryPage.css */
+
+/* Este é o container que fica DENTRO do <main> */
+.category-page-container {
+  width: 100%;
+  background-color: #fff;
+  padding: 2rem;
+  border-radius: 8px;
+  border: 1px solid #e9ecef;
+  min-height: 300px; 
+}
+
+/* Estilo para o título da página */
+.category-title {
+  font-size: 2rem;
+  font-weight: 700;
+  border-bottom: 3px solid var(--primary-green);
+  padding-bottom: 1rem;
+  margin-bottom: 2rem;
+  margin-top: 0; /* Reset */
+}
+
+/* Estilo para a mensagem de "vazio" */
+.category-empty-message {
+  font-size: 1.1rem;
+  color: #555;
+  margin-top: 1rem;
+}
+
+/* Reutilizando a mesma classe de grid da HomePage */
+.news-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1.5rem;
+  margin-top: 1rem;
+}
+
+/* Estilos para os botões de paginação */
+.pagination-controls {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 2.5rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--color-border);
+}
+
+.pagination-controls button {
+  padding: 0.6rem 1.2rem;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+  background-color: var(--primary-green);
+  color: #fff;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.pagination-controls button:hover:not(:disabled) {
+  background-color: var(--primary-primary-dark);
+}
+
+.pagination-controls button:disabled {
+  background-color: #ccc;
+  cursor: not-allowed;
+}
+
+.pagination-controls span {
+  font-weight: 500;
+  color: var(--color-text-secondary);
+}

@@ -1,0 +1,32 @@
+/* src/components/Footer/Footer.css */
+.footer-container {
+  grid-area: footer; /* <-- A LINHA MAIS IMPORTANTE DESTE ARQUIVO */
+  
+  background-color: #f8f9fa;
+  border-top: 1px solid #dee2e6;
+  padding: 2rem 1rem;
+  text-align: center;
+  color: #6c757d;
+  width: 100%;
+  margin-top: auto;
+}
+
+.footer-content {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.footer-links {
+  margin-top: 0.5rem;
+}
+
+.footer-links a {
+  color: var(--primary-green);
+  text-decoration: none;
+  margin: 0 10px;
+  font-weight: 500;
+}
+
+.footer-links a:hover {
+  text-decoration: underline;
+}

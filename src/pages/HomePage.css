@@ -1,20 +1,27 @@
 /* src/pages/HomePage.css */
-.main-content-area {
-  max-width: 1200px;
-  margin: 0 auto;
-  padding: 2rem;
+
+/* Este é o container que fica DENTRO do <main> na HomePage */
+.homepage-content {
+  width: 100%; 
+  display: flex;
+  flex-direction: column;
+  gap: 2.5rem; 
 }
 
-.main-content-area h2 {
-  font-size: 1.75rem;
-  margin-bottom: 1.5rem;
-  border-bottom: 1px solid var(--color-border);
-  padding-bottom: 0.5rem;
+/* Esta seção é para "conter" o carousel e impedi-lo de quebrar o layout */
+.carousel-section {
+  width: 100%;
+  max-width: 100%; 
+  overflow: hidden; /* Impede que o carousel "vaze" */
+  display: block; 
 }
 
+/* Esta classe .news-grid é usada pelo Skeleton 
+  e pelo componente CategorySection.tsx.
+*/
 .news-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
   gap: 1.5rem;
   margin-top: 1rem;
 }

@@ -1,0 +1,43 @@
+/* src/components/PublicSidebar/PublicSidebar.css */
+.public-sidebar-container {
+  grid-area: sidebar; /* <-- A LINHA MAIS IMPORTANTE DESTE ARQUIVO */
+  
+  background-color: #ffffff;
+  padding: 1rem;
+  border-radius: 8px;
+  border: 1px solid #e9ecef;
+  align-self: start; 
+}
+
+.sidebar-widget {
+  margin-bottom: 1.5rem;
+}
+
+.sidebar-title {
+  font-size: 1.25rem;
+  border-bottom: 3px solid var(--primary-green); /* Cor verde */
+  padding-bottom: 0.5rem;
+  margin-bottom: 1rem;
+  font-weight: 700;
+}
+
+.sidebar-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.sidebar-list li {
+  margin-bottom: 0.75rem;
+}
+
+.sidebar-list li a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+  font-size: 0.95rem;
+}
+
+.sidebar-list li a:hover {
+  color: var(--primary-green);
+}
